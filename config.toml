@@ -15,7 +15,7 @@ enableEmoji = true
 
   [params.footer]
     poweredBy = false
-    customText = "Sovereign Hive Pty Ltd — ABN 24 661 737 376"
+    customText = "Sovereign Hive — ABN 24 661 737 376"
 
   [params.sidebar]
     subtitle = "Your hardware. Your AI. Your sovereignty."
