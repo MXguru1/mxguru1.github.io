@@ -28,4 +28,4 @@ Built on 11 sub-projects with frozen-contract architecture, defense-in-depth con
 
 ## Built by
 
-Sovereign Hive Pty Ltd — ABN 24 661 737 376. Queensland, Australia. 100% Indigenous-owned.
+Sovereign Hive — ABN 24 661 737 376. Queensland, Australia. 100% Indigenous-owned.
